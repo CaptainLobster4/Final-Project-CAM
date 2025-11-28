@@ -69,9 +69,7 @@ public class GameEnding : MonoBehaviour
             }
             else
             {
-                Application.Quit();
-                Time.timeScale = 0;
-
+                SceneManager.LoadScene(0); // Go to main menu after winning
             }
         }
     }
