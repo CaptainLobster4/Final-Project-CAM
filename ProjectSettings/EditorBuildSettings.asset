@@ -8,5 +8,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_3DStealthGame/Tutorial_Demo/Demo_Scenes/MainMenu.unity
     guid: e0afa25d30aeb924895fa68e23be7af2
+  - enabled: 1
+    path: Assets/3DStealthGame_CAM_Final.unity
+    guid: adaec8e515eef5b45aa5430de4c4be93
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
